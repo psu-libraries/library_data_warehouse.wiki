@@ -1,18 +1,17 @@
-Overview of charge
+## Agenda
 
-How often to meet - weekly
+  - Overview of charge
 
-Get people comfortable
+  - How often to meet - weekly
 
-Define scope
+  - Define scope
 
-Things to work on first
+  - Things to work on first
 
-Stake holders - Personas - probably
+    - Stake holders - Personas - probably
+      - ID stake holders
+        - Anyone who could use data to make decisions
+    - Come up with interview schema
+      - Semi structured
 
-ID stake holders
-Anyone who could use data to make decisions
-Liasons
-branch operations
-Come up with interview schema
-Semi structured
+   - Assing tasks
