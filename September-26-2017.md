@@ -17,3 +17,12 @@
     1. Spec out tech architecture
     1. Write report
 1. Assign tasks
+
+
+## Notes
+
+Decided weekly meetings are best. Time to be determined.
+
+Scope - fairly broad, steering committee will focus on identifying stakeholders, data streams, developing data dictionaries, polices. Technical development will be suggested but mostly left for developers.
+
+Communication - 
