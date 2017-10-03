@@ -1,4 +1,4 @@
-# Draft Interview Schema for Interviewing library data stakeholders:
+# Draft Interview Schema for Interviewing Library Data Stakeholders:
 ### Intro:
 The DWSC has been charged to conduct a data inventory and make recommendations for what data to include. We’ve only recently started meeting, and have a plan forward which starts with talking with appropriate stakeholders. We’ve identified representative stakeholders from across the Libraries who’ve been determined to use library data in their decision-making processes. Want to talk with you about the decisions you make informed by library data to learn what data is essential to your processes, the data you are most comfortable using, and where the available data is insufficient for your decision-making processes.
 
