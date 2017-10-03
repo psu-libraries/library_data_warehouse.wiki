@@ -34,3 +34,13 @@ The DWSC has been charged to conduct a data inventory and make recommendations f
 * Why do you feel that way?
 
 
+### Action Items
+   - Final review and finalize interview schema
+   - Review stakeholders list in box 
+
+   - Next meeting 
+      - Finalize interview
+      - Pick top priorities for interview
+      - Assign interviewees
+
+
