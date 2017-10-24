@@ -10,7 +10,9 @@ Agenda
 
     commercial_name: <name used by the vendor>
 
-    common_names: <name of data source as it is used in the libraries, may be more than one>
+    common_names: <name of data source as it is used in the libraries, may be more than one. maybe historical names>
+
+    previous_data_sources: <somehow link legacy data sources to the one that now exists i.e. ems --> ask.spaces>
 
     location: <where to access the data, URL or some other resource locator>
 
@@ -40,5 +42,11 @@ Agenda
     type:  integer|float|string|text|boolean|enumerated
 
     size: (maybe)
+
+***
+
+## Migrations 
+
+Document migrations from legacy sources to the one that supplanted it. 
  
 TODO: review DDI and EML for potential additional information.
