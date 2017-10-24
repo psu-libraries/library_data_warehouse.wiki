@@ -43,10 +43,12 @@ Agenda
 
     size: (maybe)
 
+TODO: review DDI and EML for potential additional information.
+
 ***
 
 ## Migrations 
 
 Document migrations from legacy sources to the one that supplanted it. 
  
-TODO: review DDI and EML for potential additional information.
+
