@@ -48,6 +48,13 @@ need to also record destination table but this happen after this committee is do
 
 TODO: review DDI and EML for potential additional information.
 
+The DDI Codebook schema is at https://www.ddialliance.org/Specification/DDI-Codebook/2.5/#2.5xml. There are a lot of ways to look at it from the raw XML schema file to a handbook, and examples.
+
+Ecological Metadata Language is at https://knb.ecoinformatics.org/#external//emlparser/docs/index.html
+
+Both of these are very large complex standards, so it will take some digging to get at what we want if we want to pursue these.
+
+
 ***
 
 ## Migrations 
