@@ -7,13 +7,18 @@ Agenda
 ***
 ## Data source template
 
-    Name: <name of data source>
 
-    Location: <where to access the data, URL or some other resource locator>
+    commercial_name: <name used by the vendor>
 
-    Description:  <describe the resource>
+    common_names: <name of data source as it is used in the libraries, may be more than one>
 
-    Contact: <who to contact about the resource>
+    location: <where to access the data, URL or some other resource locator>
+
+    description:  <describe the resource>
+
+    local_contact: <who to contact locally about the resource>
+
+    vendor_contact: <who or where to contact at the vendor>
 
     access:  <how to access the data, ie. API, web form, db query>
 
