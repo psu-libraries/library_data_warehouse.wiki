@@ -33,13 +33,16 @@ Agenda
 
 ## Data Dictionary Template
 
+file name should be source name. i.e. desktracker.txt (yml)
+need to also record destination table but this happen after this committee is done.
+
     source_field_name:  field name as it is in the data source
 
     warehouse_field_name: this may need to be different for a variety of reasons
 
     description: describe the content of the field
 
-    type:  integer|float|string|text|boolean|enumerated
+    type:  integer|float|string|text|boolean|enumerated|date|time|date_time|timestamp
 
     size: (maybe)
 
