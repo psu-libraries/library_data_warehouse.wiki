@@ -1,19 +1,35 @@
 Agenda
-  Interview update
+  * Interview update
 
-  Tentative data template
+   * Tentative data template
 
-   **Name: ** <name of data source>
 
-   **Location: ** <where to access the data, URL or some other resource locator>
+***
+## Data source template
 
-   **Description: ** <describe the resource>
+    **Name: ** <name of data source>
 
-   **Contact: ** <who to contact about the resource>
+    **Location: ** <where to access the data, URL or some other resource locator>
 
-   **Access: ** <how to access the data, ie. API, web form, db query>
+    **Description: ** <describe the resource>
 
-   **Notes: ** <any other notes>
+    **Contact: ** <who to contact about the resource>
 
-   **Data Dictionary: ** <inline or location to supporting file>
+    **Access: ** <how to access the data, ie. API, web form, db query>
 
+    **Notes: ** <any other notes>
+
+    **Data Dictionary: ** <inline or location to supporting file>
+
+
+***
+
+## Data Dictionary Template
+
+    **source_field_name: ** field name as it is in the data source
+    **warehouse_field_name: ** this may need to be different for a variety of reasons
+    **description: ** describe the content of the field
+    **type: ** integer|float|string|text|boolean|enumerated
+    **size: ** (maybe)
+ 
+TODO: review DDI and EML for potential additional information.
