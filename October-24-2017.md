@@ -27,9 +27,13 @@ Agenda
 ## Data Dictionary Template
 
     source_field_name:  field name as it is in the data source
+
     warehouse_field_name: this may need to be different for a variety of reasons
+
     description: describe the content of the field
+
     type:  integer|float|string|text|boolean|enumerated
+
     size: (maybe)
  
 TODO: review DDI and EML for potential additional information.
