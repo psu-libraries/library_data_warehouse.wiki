@@ -5,7 +5,7 @@ Meeting Notes:
 * Discussed the interviews completed to date noting interesting elements that surface in the process
     * A couple of interesting areas that surfaced include:
         * Sue K. collects the names of alumni who use our alumni available databases as evidence of the value of the expense to Development. The harvest and identification processes (unique individual & database they accessed) is facilitated by Vicki Brightbill in I-tech.
-        * Bonnie I. collects keystroke data related [I think] to UX studies
+        * Bonnie I. collects keystroke data related to UX studies [I think] 
 *ARL Assessment Program Visioning Task Force Recommendations Report
     *Steve brought up a recent ARL report which makes recommendations for advancing library assessment including:
         * the need to connect library efforts to strategic planning at the parent institution level
