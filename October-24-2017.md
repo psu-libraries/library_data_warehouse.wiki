@@ -24,6 +24,10 @@ Agenda
 
     access:  <how to access the data, ie. API, web form, db query>
 
+    owner: the person responsible for the data source
+
+    strategic_initiative: the university of library strategic goal that this data source serves
+
     Notes:  <any other notes>
 
     Data Dictionary: <inline or location to supporting file>
@@ -45,6 +49,8 @@ need to also record destination table but this happen after this committee is do
     type:  integer|float|string|text|boolean|enumerated|date|time|date_time|timestamp
 
     size: (maybe)
+
+    creator: who created this item 
 
 TODO: review DDI and EML for potential additional information.
 
