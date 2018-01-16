@@ -17,3 +17,7 @@
 [[December 5 2017|December-5-2017]] How to Make a Persona
 
 [[December 12 2017 | December-12-2017]]
+
+Skipped a meeting of notes.
+
+[[January 16 2018 | January-16-2018]] Discussed Data Source tickets
