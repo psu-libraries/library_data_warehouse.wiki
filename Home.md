@@ -21,3 +21,4 @@
 Skipped a meeting of notes.
 
 [[January 16 2018 | January-16-2018]] Discussed Data Source tickets
+[[January 30 2018 | January-30-2018]]
