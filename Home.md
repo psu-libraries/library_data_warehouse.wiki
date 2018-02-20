@@ -27,3 +27,5 @@ Skipped a meeting of notes.
 [[February 6 2018 | February-6-2018]]
 
 [[February 13 2018 | February-13-2018]]
+
+[[February 20 2018 | February-20-2018]]
