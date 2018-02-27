@@ -1,6 +1,8 @@
 ### Attendees
    Julia Proctor
+
    Sherry Lonsdale
+
    Rob Olendorf
 
 ### Notes
