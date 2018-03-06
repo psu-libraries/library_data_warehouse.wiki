@@ -24,13 +24,26 @@
 
 ### University Data Policy
 
+- Refer to policy. Abstract what is relevant to the data warehouse
+
 ### Library Data Policy
+
+- Refer to policy. Abstract what is relevant to the data warehouse
 
 ### Recommended Data Warehouse Policies
 
+- Adding data source
+
+- Deprecating data sources
+
+- Privacy 
+  - Role based access to attributes
+  - How to allow access based on request
+  - What is completely public
+
 ## Sustainability
 
-## Assessment 
+## Assessment
 
 ## Affinities With Other Units
 
