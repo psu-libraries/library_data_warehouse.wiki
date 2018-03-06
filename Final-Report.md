@@ -14,6 +14,12 @@
 
 ## Activities
 
+## Data Inventory and Recommendations
+
+## Recommended Features
+
+## Infrastructure
+
 ## Policy
 
 ### University Data Policy
@@ -22,19 +28,13 @@
 
 ### Recommended Data Warehouse Policies
 
-### Data Inventory and Recommendations
+## Sustainability
 
-### Recommended Features
+## Assessment 
 
-### Infrastructure
+## Affinities With Other Units
 
-### Sustainability
+## Constraints, Risks and Dependencies
 
-### Assessment 
-
-### Affinities With Other Units
-
-### Constraints, Risks and Dependencies
-
-### Contributions to Diversity
+## Contributions to Diversity
 
