@@ -34,6 +34,10 @@ The steering committee began weekly meetings in December 2017. To date, the Stee
 
 ### Recommended Data Warehouse Policies
 
+- Policies concerning data collection
+  - Standardizing data collected and procedures
+
+
 - Adding data source
 
 - Deprecating data sources
@@ -45,9 +49,28 @@ The steering committee began weekly meetings in December 2017. To date, the Stee
 
 ## Sustainability
 
+- Resources needed for initial development
+
+- Anticipated resources needed for operation and enhancement
+
 ## Assessment
 
+- Is the data warehouse meeting the needs of the users?
+  - Examples of use?
+- Is the data going in of sufficient quality?
+  - Data quality analysis 
+- Is it behaving as expected?
+  - Automated tests to ensure data is being ingested
+  - Regression testing 
+
 ## Affinities With Other Units
+
+- LLS Services
+- Collection Reporting Group
+- University Director of Business Intelligence Reporting
+- University Data Warehouse
+- ACI
+- 
 
 ## Constraints, Risks and Dependencies
 
