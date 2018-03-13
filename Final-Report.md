@@ -10,7 +10,33 @@
 
 ## Introduction
 
+- Synopsis of charge. 
+- History
+  - Data Vis report
+- Connection to strategic plans
+  - University
+  - Libraries
+- How we did 
+  - Interview stakeholders
+    - list of categories
+    - Personas
+    - Identify data sources
+    - Identify required and desirable features
+  - Files on Github
+  - Files on Box
+  - Data sources as Github Issues
+
+
+
 ## Motivations and Assumptions
+
+- Opening data and making it more available internally and externally
+- Inform decision making
+  - provide a more common basis for decision making
+- Reduce redundancy 
+- Increase efficiency
+- Allow data synthesis to increase the value of the data that would not be there if the data was held separately.
+- 
 
 ## Activities
 
@@ -19,6 +45,21 @@ The steering committee began weekly meetings in December 2017. To date, the Stee
 ## Data Inventory and Recommendations
 
 ## Recommended Features
+
+- Data Storage 
+
+- Data normalization
+
+- Controlled direct read access to storage
+
+- Role based views
+
+- API access
+
+- Administrative Interface 
+
+- API access for specialized views and dashboards
+
 
 ## Infrastructure
 
