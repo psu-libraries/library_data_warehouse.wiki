@@ -33,7 +33,14 @@
         -Strategy: Open Educational Resources
            -Vision: To guide the University in becoming a leader in open and affordable course content among its peer institutions in support of the access and affordability imperative.
 
-  * Libraries
+  -University Libraries Strategic Plan, Programmatic Areas:
+     -Discovery, Access & Preservation
+        -Goal 1: Simplify finding and access to collections and other information sources. 
+        -Goal 2: Improve access for future generations through stewardship of collections and resources
+     -Advancing University Research
+        -Goal 1: Provide scholarly collections and services needed for cross-disciplinary research, by undergraduate, graduate, and faculty researchers
+        -Goal 2: Maximize the array of research materials available to the Penn State community by broadening the concept of what constitutes “collecting” and by promoting new forms of scholarly communication.
+
 - How we did 
   - Interview stakeholders
     - list of categories
