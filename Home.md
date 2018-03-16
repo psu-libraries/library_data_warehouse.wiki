@@ -34,7 +34,7 @@ Skipped a meeting of notes.
 
 [[March 6 2018 | March-6-2018]]
 
-[[MARCH 12 2018 | March-12-2018]]
+[[March 12 2018 | March-12-2018]]
 
 ### Reports and Other Materials
 
