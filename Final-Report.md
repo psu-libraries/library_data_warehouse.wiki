@@ -14,8 +14,10 @@
 - History
   - Data Vis report
 - Connection to strategic plans
-  * - University
-*   - Libraries
+  - University
+     - Strategy 1: Infrastructure
+         - Goal: Utilize digital infrastructures to connect and network Penn State and private/public entities; ensure modernization of equipment and policies to support digital innovation
+  * Libraries
 - How we did 
   - Interview stakeholders
     - list of categories
