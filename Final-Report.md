@@ -18,7 +18,21 @@
      - University
         - Strategy 1: Infrastructure
            - Goal: Utilize digital infrastructures to connect and network Penn State and private/public entities; ensure modernization of equipment and policies to support digital innovation
-     - 
+        -Strategy 2: Education
+           -Goal: Build, coordinate, and strengthen our capacities in data science, analytics, interconnectivity, and artificial intelligence
+           -Goal: Coordinate and strengthen programs related to developing optimal, secure, interconnected, and legal cyber environments
+        -Strategy 3: Research
+           -Goal: Grow Penn State’s research network integration and interconnectivity and facilitate its use to solve 21st-Century problems, including smart-and-connected communities that use secure and legal cyber environments
+           -Goal: Leverage big data for decision-making in novel fields, and translate this work for widespread dissemination by educators and reporters (is this a stretch?)
+     -Transforming Education
+        -Strategy: Learning Analytics
+           -Vision: To advance the use of appropriate learning analytic tools and sharing of relevant data with students, faculty, and staff members on a timely basis to enhance student success.
+        -Strategy: College Readiness/Earning a Penn State Degree
+           -Vision: To identify opportunities and pursue initiatives to improve access to, and affordability of, a Penn State education.
+     -Goal 2: Transform the Teaching and Learning Environment
+        -Strategy: Open Educational Resources
+           -Vision: To guide the University in becoming a leader in open and affordable course content among its peer institutions in support of the access and affordability imperative.
+
   * Libraries
 - How we did 
   - Interview stakeholders
