@@ -14,8 +14,8 @@
 - History
   - Data Vis report
 - Connection to strategic plans
-  - University
-  - Libraries
+  * - University
+*   - Libraries
 - How we did 
   - Interview stakeholders
     - list of categories
