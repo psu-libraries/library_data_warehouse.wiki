@@ -18,7 +18,7 @@
      - Driving Digital Innovation
         - Strategy 1: Infrastructure
            - Goal: Utilize digital infrastructures to connect and network Penn State and private/public entities; ensure modernization of equipment and policies to support digital innovation
-        -Strategy 2: Education
+        - Strategy 2: Education
            -Goal: Build, coordinate, and strengthen our capacities in data science, analytics, interconnectivity, and artificial intelligence
            -Goal: Coordinate and strengthen programs related to developing optimal, secure, interconnected, and legal cyber environments
         -Strategy 3: Research
