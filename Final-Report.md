@@ -14,8 +14,8 @@
 - History
   - Data Vis report
 - Connection to strategic plans
-  - Driving Digital Innovation
-     - University
+  - University Strategic Plan, Thematic Priorities
+     - Driving Digital Innovation
         - Strategy 1: Infrastructure
            - Goal: Utilize digital infrastructures to connect and network Penn State and private/public entities; ensure modernization of equipment and policies to support digital innovation
         -Strategy 2: Education
