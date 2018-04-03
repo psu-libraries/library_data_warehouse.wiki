@@ -24,6 +24,8 @@
   - Files on Box
   - Data sources as Github Issues
 
+- Intended scope
+
 - Motivations and Assumptions 
 - Opening data and making it more available internally and externally
 - Inform decision making
