@@ -8,12 +8,32 @@
 - Matt Cizek
 - Nathan Piekielek (through February 2018)
 
-## Introduction
+## Introduction (Steve)
 
 - Synopsis of charge. 
 - History
   - Data Vis report
-- Connection to strategic plans
+
+- How we did 
+  - Interview stakeholders
+    - list of categories
+    - Personas
+    - Identify data sources
+    - Identify required and desirable features
+  - Files on Github
+  - Files on Box
+  - Data sources as Github Issues
+
+- Motivations and Assumptions 
+- Opening data and making it more available internally and externally
+- Inform decision making
+  - provide a more common basis for decision making
+- Reduce redundancy 
+- Increase efficiency
+- Allow data synthesis to increase the value of the data that would not be there if the data was held separately.
+- 
+
+## Connection to strategic plans (Sherry )
   - University Strategic Plan, Thematic Priorities
      - Driving Digital Innovation
         - Strategy 1: Infrastructure
@@ -41,35 +61,17 @@
         - Goal 1: Provide scholarly collections and services needed for cross-disciplinary research, by undergraduate, graduate, and faculty researchers
         - Goal 2: Maximize the array of research materials available to the Penn State community by broadening the concept of what constitutes “collecting” and by promoting new forms of scholarly communication.
 
-- How we did 
-  - Interview stakeholders
-    - list of categories
-    - Personas
-    - Identify data sources
-    - Identify required and desirable features
-  - Files on Github
-  - Files on Box
-  - Data sources as Github Issues
 
 
 
-## Motivations and Assumptions
 
-- Opening data and making it more available internally and externally
-- Inform decision making
-  - provide a more common basis for decision making
-- Reduce redundancy 
-- Increase efficiency
-- Allow data synthesis to increase the value of the data that would not be there if the data was held separately.
-- 
-
-## Activities
+## Activities (move to intro)
 
 The steering committee began weekly meetings in December 2017. To date, the Steering Committee has created and deployed a semi-structured interview protocol designed to solicit information relative to the data needs of library personnel. Developed a prioritized list of potential interviewees from across the University Libraries. Conducted interviews with 23 individuals representing 14 functional roles, across 15 University Park and two campus libraries. Interview data were used to create five aggregate personas to inform data needs. These personas were added to the [PSU-libraries Github repository of personas](https://github.com/psu-libraries/personas/wiki). Additionally, interview data were used to develop a matrix of identified data needs across interviewees and roles to create a prioritized list of data sources and desired data. An investigation comparing intended Data Warehouse practices with University and University Libraries policies particularly as related to data access, privacy and confidentiality was conducted, finding no conflicts between intended practice and institutional policies.
 
-## Data Inventory and Recommendations
+## Data Inventory and Recommendations (Rob)
 
-## Recommended Features
+## Recommended Features (Rob)
 
 - Data Storage 
 
@@ -86,11 +88,14 @@ The steering committee began weekly meetings in December 2017. To date, the Stee
 - API access for specialized views and dashboards
 
 
-## Infrastructure
+## Infrastructure (Rob)
 
-## Policy
+- Resources needed for initial development
+- 
 
-### University Data Policy
+## Policy (Julia)
+
+### University Data Policy 
 
 - Refer to policy. Abstract what is relevant to the data warehouse
 
@@ -103,7 +108,6 @@ The steering committee began weekly meetings in December 2017. To date, the Stee
 - Policies concerning data collection
   - Standardizing data collected and procedures
 
-
 - Adding data source
 
 - Deprecating data sources
@@ -113,23 +117,51 @@ The steering committee began weekly meetings in December 2017. To date, the Stee
   - How to allow access based on request
   - What is completely public
 
-## Sustainability
+## Marketing and education
 
-- Resources needed for initial development
+Making sure that people know about it and that they are trained to use it
+  - Marketing
+
+  - Workshops
+
+  - Good documentation
+
+  - 
+
+## Sustainability (Sherry)
+
 
 - Anticipated resources needed for operation and enhancement
 
-## Assessment
+  - Plan for flexibility changes to ILS
+
+  - Changes to other data source
+
+     - Will need to commit resources to implement changes
+
+  - if we use our own hardware plan for lifecycle 
+
+  - if we use cloud-ish services plan for paying for it
+
+- What department pays for it / ownership
+
+- 
+
+
+## Assessment (Steve)
 
 - Is the data warehouse meeting the needs of the users?
   - Examples of use?
 - Is the data going in of sufficient quality?
   - Data quality analysis 
+- What is the ROI?
+  - Quarterly report of of usage  
+
 - Is it behaving as expected?
   - Automated tests to ensure data is being ingested
   - Regression testing 
 
-## Affinities With Other Units
+## Affinities With Other Units (matt)
 
 - LLS Services
 - Collection Reporting Group
@@ -138,7 +170,32 @@ The steering committee began weekly meetings in December 2017. To date, the Stee
 - ACI
 - 
 
-## Constraints, Risks and Dependencies
+## Constraints, Risks and Dependencies (matt)
 
-## Contributions to Diversity
+( hopefully we have planned to avoid these risks, such as policies for private data, policy for data documentation)
 
+
+## risks
+- Money
+
+- Reliability of data, loss of context
+
+- lack of use
+
+- Release of private data
+
+## constraints
+
+- funding
+
+- Not all data will be in scope
+
+## dependencies
+
+- data sources
+
+
+
+## Contributions to Diversity (matt)
+
+ - we really don't know except the idea that open data/open access/open source gives under priveleged/represented communities access to information that the would not otherwise have.
