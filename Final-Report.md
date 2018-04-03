@@ -61,9 +61,7 @@
         - Goal 1: Provide scholarly collections and services needed for cross-disciplinary research, by undergraduate, graduate, and faculty researchers
         - Goal 2: Maximize the array of research materials available to the Penn State community by broadening the concept of what constitutes “collecting” and by promoting new forms of scholarly communication.
 
-
-
-
+** University Open Access Task force, and also a Library Open Access committee that fits in here somewhere **
 
 ## Activities (move to intro)
 
@@ -115,7 +113,7 @@ The steering committee began weekly meetings in December 2017. To date, the Stee
 - Privacy 
   - Role based access to attributes
   - How to allow access based on request
-  - What is completely public
+  - What is completely public, much of the data should be publicly available as responsibly possible
 
 ## Marketing and education
 
@@ -145,8 +143,6 @@ Making sure that people know about it and that they are trained to use it
 
 - What department pays for it / ownership
 
-- 
-
 
 ## Assessment (Steve)
 
@@ -168,7 +164,8 @@ Making sure that people know about it and that they are trained to use it
 - University Director of Business Intelligence Reporting
 - University Data Warehouse
 - ACI
-- 
+- University open Access taskforce
+- Library Open@PSU  
 
 ## Constraints, Risks and Dependencies (matt)
 
