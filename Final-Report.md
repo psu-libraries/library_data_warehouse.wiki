@@ -101,7 +101,20 @@ The steering committee began weekly meetings in December 2017. To date, the Stee
 
 ### Library Data Policy
 
+[Work in progress]
+
 - Refer to policy. Abstract what is relevant to the data warehouse
+
+The Data Access and Patron Privacy Team report states that as of May 2018 Penn State will be adopting a unified policy with regard to confidentiality and privacy that aligns with the European Union's General Data Protection Regulation Policy. Our local policy will be retired at that time. Currently our policy requires the following:
+
+records of all kinds of borrowing and use of library materials and equipment are confidential.  
+
+-in compliance with federal and state laws, professional standards of confidentiality
+-ALA Code of Ethics: "We protect each library user's right to privacy and confidentiality with respect to information sought or received and resources consulted, borrowed, acquired, or transmitted." 
+-Pennsylvania Statute:"Records related to the circulation of library materials which contain the names or other personally identifying details regarding the users of the State Library or any local library which is established or maintained under any law of the Commonwealth or the library of any university, college or educational institution chartered by the Commonwealth or the library of any public school or branch reading room, deposit station or agency operated in connection therewith, shall be confidential and shall not be made available to anyone except by a court order in a criminal proceeding." (24 P.S. 9375, 2012)
+-FERPA
+
+-Acquisitions information such as prices paid for licensed materials also must remain confidential.
 
 ### Recommended Data Warehouse Policies
 
