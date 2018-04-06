@@ -17,6 +17,8 @@ An investigation comparing intended Data Warehouse practices with University and
 
 The Steering Committee recognize the promise of this project to academic libraries. The motivations and assumptions made in addressing the charge directly relate to opening library data, making it more available internally and externally. By connecting related but otherwise disconnected data redundancies will be reduced and efficiencies increased allowing for data synthesis to increase the data’s value that would not exist if held separately. It will enhance the ability of the University Libraries to inform decision making by providing a common basis for decision making, and enhance the ability to assess the impact of library services and resources. To promote the openness of the project, the work of the committee was documented using Github. Any files that included sensitive or personally identifiable information were stored in Box, otherwise all documentation including this report is available on Github. 
 
+-Data sources as Github Issues was not addressed in the above. Does it need to be?
+
 ## Connection to strategic plans (Sherry )
   - University Strategic Plan, Thematic Priorities
      - Driving Digital Innovation
