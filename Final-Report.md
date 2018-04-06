@@ -10,7 +10,7 @@
 
 ## Introduction (Steve)
 Notes:
-- Data sources as Github Issues was not addressed in the above. Does it need to be?
+- Data sources as Github Issues was not addressed in the below. Does it need to be?
 - Have at this, update as desired
 
 The Data Warehouse Steering Committee was charged with conducting a data inventory to recommend data for inclusion, review related University Libraries data policies and procedures, and to develop a plan for the infrastructure necessary for storing and sharing of data including a plan for sustainability. The project builds from recommendations from the Library Data Visualization Team report from April 2016 which recommended creating a team to identify data sources for inclusion and developing a data warehouse before deciding on a visualization tool. The Steering Committee met weekly from December 2017 through June 2018.
