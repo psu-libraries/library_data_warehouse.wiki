@@ -9,31 +9,13 @@
 - Nathan Piekielek (through February 2018)
 
 ## Introduction (Steve)
+The Data Warehouse Steering Committee was charged with conducting a data inventory to recommend data for inclusion, review related University Libraries data policies and procedures, and to develop a plan for infrastructure necessary for storing and sharing of data including a plan for sustainability. The project builds from recommendations from the Library Data Visualization Team report from April 2016 which recommended creating a team to identify data sources for inclusion and developing a data warehouse before deciding on a visualization tool. The Steering Committee met weekly from December 2017 through June 2018.
 
-- Synopsis of charge. 
-- History
-  - Data Vis report
+A process for conducting a needs assessment to solicit information relative to the data needs of library personnel was developed. This included developing a list of stakeholders representing roles across the University Libraries system from which a prioritized list was developed, and the development of a semi-structured interview protocol. This protocol was used to conduct interviews with 23 individuals representing 14 functional roles across 15 University Park and two campus libraries. The resulting interview data were used to create five aggregate personas to inform data needs. These personas were added to the PSU-libraries Github repository of personas. Interview data were used to develop a matrix of data needs across interviewees and roles to create a prioritized list of data sources and desired data. 
 
-- How we did 
-  - Interview stakeholders
-    - list of categories
-    - Personas
-    - Identify data sources
-    - Identify required and desirable features
-  - Files on Github
-  - Files on Box
-  - Data sources as Github Issues
+An investigation comparing intended Data Warehouse practices with University and University Libraries policies as related to data access, privacy and confidentiality was conducted, finding no conflicts between intended practice and institutional policies.
 
-- Intended scope
-
-- Motivations and Assumptions 
-- Opening data and making it more available internally and externally
-- Inform decision making
-  - provide a more common basis for decision making
-- Reduce redundancy 
-- Increase efficiency
-- Allow data synthesis to increase the value of the data that would not be there if the data was held separately.
-- 
+The Steering Committee recognize the promise of this project to academic libraries. The motivations and assumptions made in addressing the charge directly relate to opening library data, making it more available internally and externally. By connecting related but otherwise disconnected data redundancies will be reduced and efficiencies increased allowing for data synthesis to increase the data’s value that would not exist if held separately. It will enhance the ability of the University Libraries to inform decision making by providing a common basis for decision making, and enhance the ability to assess the impact of library services and resources. To promote the openness of the project, the work of the committee was documented using Github. Any files that included sensitive or personally identifiable information were stored in Box, otherwise all documentation including this report is available on Github. 
 
 ## Connection to strategic plans (Sherry )
   - University Strategic Plan, Thematic Priorities
