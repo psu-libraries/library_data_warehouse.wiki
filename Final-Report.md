@@ -84,15 +84,19 @@ The Steering Committee recognizes the promise of this project to academic librar
 
 - Refer to policy. Abstract what is relevant to the data warehouse
 
+The Data Access and Patron Privacy Team report states that as of May 2018 Penn State will be adopting a unified policy with regard to confidentiality and privacy that aligns with the European Union's General Data Protection Regulation Policy. Our local policy will be retired at that time.  
+
+-FERPA
+
 ### Library Data Policy
 
 - Refer to policy. Abstract what is relevant to the data warehouse
 
-The Data Access and Patron Privacy Team report states that as of May 2018 Penn State will be adopting a unified policy with regard to confidentiality and privacy that aligns with the European Union's General Data Protection Regulation Policy. Our local policy will be retired at that time. Currently our policy requires that records of all kinds of borrowing and use of library materials and equipment are confidential.  In addition to the confidentiality regarding patron borrowing and use, pricing information for electronic licensed must remain confidential. 
+Currently Policy UL-AD08 - Confidentiality and Privacy of Patron Records requires that records of all kinds of borrowing and use of library materials and equipment are confidential.  In addition to the confidentiality regarding patron borrowing and use, pricing information for electronic licensed must remain confidential. 
 
 Openly sharing library data has many benefits; however, any data that can be used to identify library users should not be publicly available through the data warehouse. Similarly, any specific pricing information for collections materials should not be made available beyond Penn State Libraries faculty and staff. 
 
--FERPA
+
 
 
 ### Recommended Data Warehouse Policies
