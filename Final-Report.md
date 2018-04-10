@@ -150,6 +150,20 @@ Assessment of the Data Warehouse should be based on the four focal areas of meet
 Suggested action: Open Feedback Discussions:
 * Initial efforts should include developing a process for early adopters that can be employed broadly across stakeholders once the full product has been released. Open feedback discussions should focus on learning what needs are being met by the data warehouse, what needs aren’t adequately addressed in order to identify how the system can be improved to better support user needs. Ideally, these should happen at the 1-month, 3-month, and 6-month intervals with early adopters. Once the product is released broadly an initial open discussion should be scheduled for one month out, then semi-annual discussions should be scheduled. Findings from the open discussions should be summarized and reported out semi-annually.
 
+#### 2. Data Quality:
+Suggested action: Data Quality analysis
+* I don’t have any idea what this involves or how frequently it should happen (need some help here)
+* Findings from the analysis of data quality should be summarized and reported out semi-annually
+
+#### 3. System Behavior:
+Suggested action: Regression testing
+
+* (I don’t know what I’m talking about here) Regression testing should be run continuously to identify if development activities have negatively impacted earlier development….
+* Results of regression testing should be reviewed on a regular basis, and summarized and reported on semi-annually
+
+####4. Sustainability
+Suggested action: Synthesis of projected needs
+* A projection summarizing project needs informed by system performance, stakeholder feedback, system behavior and data quality evidence should be integrated into a semi-annual report.
 -----
 - Is the data warehouse meeting the needs of the users?
   - Examples of use?
