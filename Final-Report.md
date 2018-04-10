@@ -148,7 +148,7 @@ Assessment of the Data Warehouse should be based on the four focal areas of meet
 ### Focal areas:
 #### 1. Meeting User Needs:
 Suggested action: Open Feedback Discussions
-* Initial efforts should include developing a process for early adopters that can be employed broadly across stakeholders once the full product has been released. Open feedback discussions should focus on learning what needs are being met by the data warehouse, what needs aren’t adequately addressed in order to identify how the system can be improved to better support user needs. Ideally, these should happen at the 1-month, 3-month, and 6-month intervals with early adopters. Once the product is released broadly an initial open discussion should be scheduled for one month out, then semi-annual discussions should be scheduled. Findings from the open discussions should be summarized and reported out semi-annually.
+* Initial efforts should include developing a process for early adopters that can be employed broadly across stakeholders once the full product has been released. Open feedback discussions should focus on learning what needs are being met by the data warehouse, what needs aren’t adequately addressed in order to identify how the system can be improved to better support user needs. Ideally, these should happen at the 1-month, 3-month, and 6-month intervals with early adopters. Once the product is released broadly an initial open discussion should be scheduled for one month out, then semi-annual discussions should be scheduled. Findings from the open discussions including examples of use should be summarized and reported out semi-annually.
 
 #### 2. Data Quality:
 Suggested action: Data Quality Analysis
