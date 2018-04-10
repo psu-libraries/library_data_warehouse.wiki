@@ -72,6 +72,8 @@ The Steering Committee recognizes the promise of this project to academic librar
 
 - API access for specialized views and dashboards
 
+- Issues/Ticketing system
+
 
 ## Infrastructure (Rob)
 
