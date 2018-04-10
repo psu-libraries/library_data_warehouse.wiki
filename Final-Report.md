@@ -155,25 +155,24 @@ Suggested action: Data Quality Analysis
 * I don’t have any idea what this involves or how frequently it should happen (need some help here)
 * Findings from the analysis of data quality should be summarized and reported out semi-annually
 
+Notes:
+- Is the data going in of sufficient quality?
+  - Data quality analysis 
+
 #### 3. System Behavior:
 Suggested action: Regression Testing
 
 * (I don’t know what I’m talking about here) Regression testing should be run continuously to identify if development activities have negatively impacted earlier development….
 * Results of regression testing should be reviewed on a regular basis, and summarized and reported on semi-annually
+Notes:
+- Is it behaving as expected?
+  - Automated tests to ensure data is being ingested
+  - Regression testing 
+
 
 #### 4. Sustainability
 Suggested action: Synthesis of projected needs
 * A projection summarizing project needs informed by system performance, stakeholder feedback, system behavior and data quality evidence should be integrated into a semi-annual report.
------
-
-- Is the data going in of sufficient quality?
-  - Data quality analysis 
-- What is the ROI?
-  - Quarterly report of of usage  
-
-- Is it behaving as expected?
-  - Automated tests to ensure data is being ingested
-  - Regression testing 
 
 ## Affinities With Other Units (matt)
 
