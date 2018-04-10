@@ -141,6 +141,7 @@ Making sure that people know about it and that they are trained to use it
 
 
 ## Assessment (Steve)
+* annual report not semi-annual on fiscal year
 Assessment of the Data Warehouse should be based on the four focal areas of meeting the needs of users, data quality, system behavior, and if available resources are suitable for continued development and support. A semi-annual report will serve as the delivery mechanism for communicating assessment results. Ideally, reports will be drafted by the end of January and July. Component investigations should be scheduled to accommodate the timeline for reporting. 
 
 ### Focal areas:
