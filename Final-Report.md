@@ -79,7 +79,7 @@ The Steering Committee recognizes the promise of this project to academic librar
 - 
 
 ## Policy (Julia)
-
+###Rob to integrate open access policy 
 ### University Data Policy 
 
 The Data Access and Patron Privacy Team report states that as of May 2018 Penn State will be adopting a unified policy with regard to confidentiality and privacy that aligns with the European Union's General Data Protection Regulation Policy. Our local policy will be retired at that time. At the time of this writing, Penn State's Privacy Policy, AD53 is in place. AD53 defines Personally Identifiable Information (PII) as, "Information maintained by the University that can be used to distinguish or trace an individual's identity." The "General Privacy" section of the policy states, "The University shall limit the collection, use, disclosure or storage of PII to that which reasonably serves the University's academic, research, or administrative functions, or other legally required purposes. Such collection, use, disclosure and storage shall comply with applicable Federal and state laws and regulations, and University policies."
