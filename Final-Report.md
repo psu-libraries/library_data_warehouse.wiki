@@ -143,7 +143,14 @@ Making sure that people know about it and that they are trained to use it
 
 
 ## Assessment (Steve)
+Assessment of the Data Warehouse should be based on the four focal areas of meeting the needs of users, data quality, system behavior, and if available resources are suitable for continued development and support. A semi-annual report will serve as the delivery mechanism for communicating assessment results. Ideally, reports will be drafted by the end of January and July. Component investigations should be scheduled to accommodate the timeline for reporting. 
 
+### Focal areas:
+#### 1. Meeting User needs:
+Suggested action: Open Feedback Discussions:
+* Initial efforts should include developing a process for early adopters that can be employed broadly across stakeholders once the full product has been released. Open feedback discussions should focus on learning what needs are being met by the data warehouse, what needs aren’t adequately addressed in order to identify how the system can be improved to better support user needs. Ideally, these should happen at the 1-month, 3-month, and 6-month intervals with early adopters. Once the product is released broadly an initial open discussion should be scheduled for one month out, then semi-annual discussions should be scheduled. Findings from the open discussions should be summarized and reported out semi-annually.
+
+-----
 - Is the data warehouse meeting the needs of the users?
   - Examples of use?
 - Is the data going in of sufficient quality?
