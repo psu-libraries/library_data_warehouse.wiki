@@ -126,17 +126,14 @@ Making sure that people know about it and that they are trained to use it
 
 In planning the data warehouse we will also need to consider how to support and sustain this system as it is implemented and build services to the libraries user community as a long term data repository.  Determining the owner of the Data Warehouse is a consideration including allocating the necessary funding in order to sustain the expansion and growth as more data and usage is developed. Areas that will require resources and a contingency plan for data sources changing in the future.  We have identified several of these aspects as follows:
 
-    Anticipated need for operation and system/data enhancements for expansion
-
-    Anticipated need to commit resources to implement changes
-
-        Plan for flexibility changes to ILS
-
-        Changes to other data source
-        Developing changes to import from new vendor database schemas
-    Ownership
-        Initial costs and continuing our own hardware plan for lifecycle
-        Using cloud type services plan for paying for services
+    -Anticipated need for operation and system/data enhancements for expansion
+    -Anticipated need to commit resources to implement changes
+        --Plan for flexibility changes to ILS
+        --Changes to other data source
+        --Developing changes to import from new vendor database schemas
+    -Ownership
+        --Initial costs and continuing our own hardware plan for lifecycle
+        --Using cloud type services plan for paying for services
 
 ## Assessment (Steve)
 * annual report not semi-annual on fiscal year
