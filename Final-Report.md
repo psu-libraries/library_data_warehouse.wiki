@@ -88,15 +88,13 @@ The Data Access and Patron Privacy Team report states that as of May 2018 Penn S
 
 A Penn State Libraries Data Warehouse would have to take measures to ensure that PII is not being unnecessarily collected and stored, and should be regularly assessed to determine if the data being collected is serving Penn State's academic, research, or administrative functions. 
 
-The Family Educational Rights and Privacy Act (FERPA) is also a consideration for a potential Data Warehouse. FERPA requires that student education records not be released to anyone, including family members, without the student's consent. (need to add more here.)
+The Family Educational Rights and Privacy Act (FERPA) is also a consideration for a potential Data Warehouse. FERPA requires that student education records not be released to anyone, including family members, without the student's consent. Any Library employees who have increased access to patron information through the data warehouse would need FERPA training to ensure the library remains in compliance with the law. 
 
 ### Library Data Policy
 
-Currently Policy UL-AD08 - Confidentiality and Privacy of Patron Records requires that records of all kinds of borrowing and use of library materials and equipment are confidential.  In addition to the confidentiality regarding patron borrowing and use, pricing information for electronic licensed must remain confidential. 
+Currently Policy UL-AD08 - Confidentiality and Privacy of Patron Records - requires that records of all kinds of borrowing and use of library materials and equipment are confidential.  In addition to the confidentiality regarding patron borrowing and use, pricing information for electronic licenses must remain confidential. 
 
-Openly sharing library data has many benefits; however, any data that can be used to identify library users should not be publicly available through the data warehouse (are we even suggesting that we would collect and store this data?). Similarly, any specific pricing information for collections materials should not be made available beyond Penn State Libraries faculty and staff. 
-
-
+Openly sharing library data has many benefits; however, any data that can be used to identify library users should not be publicly available through the data warehouse. Similarly, any specific pricing information for collections materials should not be made available beyond Penn State Libraries faculty and staff. 
 
 
 ### Recommended Data Warehouse Policies
