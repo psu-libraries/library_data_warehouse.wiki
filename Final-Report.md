@@ -23,6 +23,9 @@ The Steering Committee recognizes the potential of this project to advance the a
 
 
 ## Connection to strategic plans (Sherry )
+
+Part of our research also involved reviewing the University Strategic Plan in addition to the University Libraries Strategic Plan to evaluate how we are strategically aligned and the specific goals we would impact with this project.  We have constructed the following two table to illustrate which sections of the strategic plans and goals are relevant and would support by developing a data warehouse and new reporting infrastructure.
+
   - University Strategic Plan, Thematic Priorities
      - Driving Digital Innovation
         - Strategy 1: Infrastructure
