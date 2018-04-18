@@ -153,7 +153,7 @@ Suggested Action: Usage Metrics Dashboard
 #### 2. Data Quality:
 Suggested action: Data Quality Analysis
 * I don’t have any idea what this involves or how frequently it should happen (need some help here)
-* Findings from the analysis of data quality should be summarized and reported out annually
+* Annual reporting should include a section on data quality management specific to each data source included.
 
 Notes:
 - Is the data going in of sufficient quality?
