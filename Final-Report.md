@@ -144,6 +144,9 @@ Assessment of the Data Warehouse should be based on the four focal areas of meet
 Suggested action: Open Feedback Discussions
 * Initial efforts should include developing a process for early adopters that can be employed broadly across stakeholders once the full product has been released. Open feedback discussions should focus on learning what needs are being met by the data warehouse, what needs aren’t adequately addressed in order to identify how the system can be improved to better support user needs. Ideally, these should happen at the 1-month, 3-month, and 6-month intervals with early adopters. One month after a broad release, an initial open discussion with all users and stakeholders should be scheduled. Semi-annual open discussions will provide periodic feedback opportunities for all stakeholders. Findings from the open discussions including examples of use and changes made should be summarized and included in the annual report.
 
+Suggested Action: Usage Metrics Dashboard
+* Development of a dashboard of measures of use over defined periods will provide an overview of the breadth and depth of system usage. Initial measures should include the number of users, number of system accesses, number of Super Users (defined as users with direct access to the database). The inclusion of measures relating to queried tables or warehouse components will assist in identifying priority areas for further development.
+
 #### 2. Data Quality:
 Suggested action: Data Quality Analysis
 * I don’t have any idea what this involves or how frequently it should happen (need some help here)
