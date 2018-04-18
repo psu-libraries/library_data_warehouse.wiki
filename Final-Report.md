@@ -165,6 +165,9 @@ Suggested action: Regression Testing
 * (I don’t know what I’m talking about here) Regression testing should be run continuously to identify if development activities have negatively impacted earlier development….
 * Results of regression testing should be reviewed on a regular basis, and summarized and reported on annually
 
+Suggested action: Server Log Analysis
+* Server logs should be consistently monitored for system behavior and include, server and query performance and appropriate refreshing of each data source as scheduled.
+
 Notes:
 - Is it behaving as expected?
   - Automated tests to ensure data is being ingested
