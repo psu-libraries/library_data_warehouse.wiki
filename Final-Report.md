@@ -151,27 +151,30 @@ Suggested Action: Usage Metrics Dashboard
 * Development of a dashboard of measures of use over defined periods will provide an overview of the breadth and depth of system usage. Initial measures should include the number of users, number of system accesses, number of Super Users (defined as users with direct access to the database). The inclusion of measures relating to queried tables or warehouse components will assist in identifying priority areas for further development.
 
 #### 2. Data Quality:
-Suggested action: Data Quality Analysis
-* I don’t have any idea what this involves or how frequently it should happen (need some help here)
-* Annual reporting should include a section on data quality management specific to each data source included.
+_Notes from March:_
+_- Is the data going in of sufficient quality?_
+  _- Data quality analysis_ 
 
-Notes:
-- Is the data going in of sufficient quality?
-  - Data quality analysis 
+Suggested action: Data Quality Analysis
+* Annual reporting should include a section on data quality management specific to each data source included.
+* _I don’t have any idea what this involves or how frequently it should happen (need some help here)_
+
 
 #### 3. System Behavior:
-Suggested action: Regression Testing
+_Notes From March:_
+_- Is it behaving as expected?_
+  _- Automated tests to ensure data is being ingested_
+  _- Regression testing _
 
-* (I don’t know what I’m talking about here) Regression testing should be run continuously to identify if development activities have negatively impacted earlier development….
+Suggested action: Regression Testing
 * Results of regression testing should be reviewed on a regular basis, and summarized and reported on annually
+* (_I don’t know what I’m talking about here) Regression testing should be run continuously to identify if development activities have negatively impacted earlier development…._
 
 Suggested action: Server Log Analysis
 * Server logs should be consistently monitored for system behavior and include, server and query performance and appropriate refreshing of each data source as scheduled.
+*_Is this what you had in mind Rob?_
 
-Notes:
-- Is it behaving as expected?
-  - Automated tests to ensure data is being ingested
-  - Regression testing 
+
 
 
 #### 4. Sustainability
