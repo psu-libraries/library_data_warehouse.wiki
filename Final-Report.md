@@ -135,18 +135,19 @@ In planning the data warehouse we will also need to consider how to support and 
         * - Using cloud type services plan for paying for services
 
 ## Assessment (Steve)
-* annual report not semi-annual on fiscal year
-Assessment of the Data Warehouse should be based on the four focal areas of meeting the needs of users, data quality, system behavior, and if available resources are suitable for continued development and support. A semi-annual report will serve as the delivery mechanism for communicating assessment results. Ideally, reports will be drafted by the end of January and July. Component investigations should be scheduled to accommodate the timeline for reporting. 
+
+### Overview:
+Assessment of the Data Warehouse should be based on the four focal areas of meeting the needs of users, data quality, system behavior, and if available resources are suitable for continued development and support. Annual fiscal-year reporting will serve as the delivery mechanism for communicating assessment results. Component investigations should be scheduled to accommodate the timeline for reporting.
 
 ### Focal areas:
 #### 1. Meeting User Needs:
 Suggested action: Open Feedback Discussions
-* Initial efforts should include developing a process for early adopters that can be employed broadly across stakeholders once the full product has been released. Open feedback discussions should focus on learning what needs are being met by the data warehouse, what needs aren’t adequately addressed in order to identify how the system can be improved to better support user needs. Ideally, these should happen at the 1-month, 3-month, and 6-month intervals with early adopters. Once the product is released broadly an initial open discussion should be scheduled for one month out, then semi-annual discussions should be scheduled. Findings from the open discussions including examples of use should be summarized and reported out semi-annually.
+* Initial efforts should include developing a process for early adopters that can be employed broadly across stakeholders once the full product has been released. Open feedback discussions should focus on learning what needs are being met by the data warehouse, what needs aren’t adequately addressed in order to identify how the system can be improved to better support user needs. Ideally, these should happen at the 1-month, 3-month, and 6-month intervals with early adopters. One month after a broad release, an initial open discussion with all users and stakeholders should be scheduled. Semi-annual open discussions will provide periodic feedback opportunities for all stakeholders. Findings from the open discussions including examples of use and changes made should be summarized and included in the annual report.
 
 #### 2. Data Quality:
 Suggested action: Data Quality Analysis
 * I don’t have any idea what this involves or how frequently it should happen (need some help here)
-* Findings from the analysis of data quality should be summarized and reported out semi-annually
+* Findings from the analysis of data quality should be summarized and reported out annually
 
 Notes:
 - Is the data going in of sufficient quality?
@@ -156,7 +157,8 @@ Notes:
 Suggested action: Regression Testing
 
 * (I don’t know what I’m talking about here) Regression testing should be run continuously to identify if development activities have negatively impacted earlier development….
-* Results of regression testing should be reviewed on a regular basis, and summarized and reported on semi-annually
+* Results of regression testing should be reviewed on a regular basis, and summarized and reported on annually
+
 Notes:
 - Is it behaving as expected?
   - Automated tests to ensure data is being ingested
@@ -165,7 +167,7 @@ Notes:
 
 #### 4. Sustainability
 Suggested action: Synthesis of projected needs
-* A projection summarizing project needs informed by system performance, stakeholder feedback, system behavior and data quality evidence should be integrated into a semi-annual report.
+* A projection summarizing project needs informed by system performance, stakeholder feedback, system behavior and data quality evidence should be integrated into an annual report.
 
 ## Affinities With Other Units (matt)
 
