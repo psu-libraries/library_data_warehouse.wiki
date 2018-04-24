@@ -229,7 +229,8 @@ Suggested action: Synthesis of projected needs
 - Collection Reporting Group
 - University Director of Business Intelligence Reporting
 - University Data Warehouse
-- ACI
+- Advanced Cyberinfrastructure (ACI)
+- Office of Planning and Assessment (OPA)
 - University open Access taskforce
 - Library Open@PSU  
 
