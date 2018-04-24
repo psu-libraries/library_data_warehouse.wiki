@@ -94,7 +94,7 @@ One of the desired features highlighted in our interviews was the need to normal
 
 Direct access to a database is typically frowned upon. However, several analysis tools currently used or potentially used require direct access to the data warehouse. User accounts can be created on an as needed basis for users with a need for direct access to the data warehouse.
 
-- Role based views
+### Role based views
 
 (forgot what we meant by this)
 
