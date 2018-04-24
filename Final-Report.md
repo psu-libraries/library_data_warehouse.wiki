@@ -116,8 +116,13 @@ The ability to address issues and requests as the arise is an important feature.
 
 ## Infrastructure (Rob)
 
-- Resources needed for initial development
-- 
+### Resources needed for initial development
+
+Initial development will require two developers, ideally at least one will be knowledgeable in data warehouses. The developers will determine the exact technological requirements in consultation with the Data Warehouse Committee. At the time of deployment, servers for the storage of data and web interface will need to be provisioned and maa
+
+### Resources required after deployment 
+
+At the time of deployment, servers for the storage of data and web interface will need to be provisioned. To facilitate maintenance and additional development will likely require 1.5 developers.
 
 ## Policy (Julia)
 ###Rob to integrate open access policy 
