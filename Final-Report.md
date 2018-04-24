@@ -84,18 +84,27 @@ To address these needs, we recommend the features outlined below, and also provi
 
 Data storage is probably the most fundamental feature of the data warehouse. As a location for storage, we recommend using cloud based storage, either storage provided by Advanced Cyberinfrastructure (ACI) or possibly commercial providers such as Amazon Web Services (AWS) or Google Computing. All of these services provide 24 hour support, manage the lifecycle of the hardware and other services that would be difficult for the library to provide on its own.
 
-The type of database varies. The two most common forms of databases currently used are SQL based databases with specialized schema, or document based NoSQL solutions. SQL based databases work best for tabular data, while NoSQL databases can be useful for less structured data such as server logs. The data in our inventory are both tabular and document based. While final decisions should be left up to the implementation team, we recommend using a hybrid approach using the PostgreSQL relational database as the primary data store, coupled with ElasticSearch indexing. PostgreSQL is a widely used open source SQL database. Additionally the current support the JSONb data type which supports NoSQL type functionality. ElasticSearch is 
+The type of database varies. The two most common forms of databases currently used are SQL based databases with specialized schema, or document based NoSQL solutions. SQL based databases work best for tabular data, while NoSQL databases can be useful for less structured data such as server logs. The data in our inventory are both tabular and document based. While final decisions should be left up to the implementation team, we recommend using a hybrid approach using the [PostgreSQL](https://www.postgresql.org/) relational database as the primary data store, coupled with [ElasticSearch](https://www.elastic.co/) indexing. PostgreSQL is a widely used open source SQL database. Additionally the current support the JSONb data type which supports NoSQL type functionality. Like Solr, ElasticSearch is a Lucene based tool for indexing text. The attractive feature with ElasticSearch is the ability to couple it with the Business Intelligence and Dashboarding tool, [Kibana](https://www.elastic.co/products/kibana), and increasingly common practice.
 
+### Data normalization
 
-- Data normalization
+One of the desired features highlighted in our interviews was the need to normalize data. Currently, users often do this themselves. The result being data is processed and normalized in differing and sometimes inefficient ways. As part of ingesting data, data should be normalized using standard best practices. Also, as noted in the policy section, normalized data collections procedures should be developed and followed.
 
-- Controlled direct read access to storage
+### Controlled direct read access to storage
+
+Direct access to a database is typically frowned upon. However, several analysis tools currently used or potentially used require direct access to the data warehouse. User accounts can be created on an as needed basis for users with a need for direct access to the data warehouse.
 
 - Role based views
 
-- API access
+(forgot what we meant by this)
 
-- Administrative Interface 
+### API access
+
+An open API should be developed giving users access to a limited subset of the data in the warehouse. Personally identifying information, and information deemed inappropriate for external consumption should be excluded. As outlined below, a committee should be given responsibility for determining which data should be open to access. An open API will also require careful documentation of the API and the data that is allowed.
+
+### Administrative Interface 
+
+
 
 - API access for specialized views and dashboards
 
