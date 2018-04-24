@@ -96,7 +96,7 @@ Direct access to a database is typically frowned upon. However, several analysis
 
 ### Role based views
 
-(forgot what we meant by this)
+**Users should be limited to what data they can see based on their role **
 
 ### API access
 
