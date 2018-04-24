@@ -104,9 +104,11 @@ An open API should be developed giving users access to a limited subset of the d
 
 ### Administrative Interface 
 
+An administrative interface is required to allow warehouse managers to perform their jobs. While direct access to a database is possible, it is not considered a best practice for most routine activities. There are several open source modules for creating such administrative interfaces, such as [ActiveAdmin](https://activeadmin.info/) in ruby. This interface will allow managers to do perform their duties, while also ensuring that any changes to the database are validated and also preventing potentially catastrophic mistakes.
+
+### API access for specialized views and dashboards
 
 
-- API access for specialized views and dashboards
 
 - Issues/Ticketing system
 
