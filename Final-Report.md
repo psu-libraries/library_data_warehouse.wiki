@@ -60,9 +60,32 @@ Part of our research also involved reviewing the University Strategic Plan in ad
 
 ## Data Inventory and Recommendations (Rob)
 
+Based on our interviews with data users and stakeholders, we identified 25 data sources that could be included in the data warehouse.  A full list of prioritized data sources are being kept as GitHub issues and can be found as a prioritized list at https://waffle.io/psu-libraries/library_data_warehouse in the prioritized column. The highest priority data sources are References/Consultations from Desk Tracker, Circulation Data from Sirsi, Instruction Statistics, 3-D printing, Electronic Resource Use, Database Use, Reserver Use and Equipment Checkout. Data were prioritized based on the number of people using the data and to the data's apparent relationship to the libraries strategic goals.
+
+While conducting the interviews and discussing the data needs with user and stakeholders, several issues became clear.
+
+- Users often manually access, process and analyze the data themselves.
+
+- Some data sets used by users are probably not appropriate for inclusion into the data warehouse.
+
+- Several users are keeping data in local spreadsheets
+
+- Data sources, needs and priorities change over time
+
+- The data sources themselves are often poorly understood by the users.
+
+- It is difficult for users to merge data from different sources together.
+
+To address these needs, we recommend the features outlined below, and also provide policy recommendations for the data warehouse that address more administrative issues.
+
 ## Recommended Features (Rob)
 
-- Data Storage 
+### Data Storage 
+
+Data storage is probably the most fundamental feature of the data warehouse. As a location for storage, we recommend using cloud based storage, either storage provided by Advanced Cyberinfrastructure (ACI) or possibly commercial providers such as Amazon Web Services (AWS) or Google Computing. All of these services provide 24 hour support, manage the lifecycle of the hardware and other services that would be difficult for the library to provide on its own.
+
+The type of database varies. The two most common forms of databases currently used are SQL based databases with specialized schema, or document based NoSQL solutions. SQL based databases work best for tabular data, while NoSQL databases can be useful for less structured data such as server logs. The data in our inventory are both tabular and document based. While final decisions should be left up to the implementation team, we recommend using a hybrid approach using the PostgreSQL relational database as the primary data store, coupled with ElasticSearch indexing. PostgreSQL is a widely used open source SQL database. Additionally the current support the JSONb data type which supports NoSQL type functionality. ElasticSearch is 
+
 
 - Data normalization
 
@@ -222,3 +245,5 @@ Suggested action: Synthesis of projected needs
 ## Contributions to Diversity (matt)
 
  - we really don't know except the idea that open data/open access/open source gives under priveleged/represented communities access to information that the would not otherwise have.
+
+
