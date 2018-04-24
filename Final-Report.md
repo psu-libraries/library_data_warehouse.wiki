@@ -108,10 +108,11 @@ An administrative interface is required to allow warehouse managers to perform t
 
 ### API access for specialized views and dashboards
 
-
+Specialized web based views and dashboards were a frequently mentioned need in our interviews. In conjunction with the development of an API, documentation, training and perhaps development support for creating dashboards for specific users would be a valuable service. Requests for creating specific views and dashboards would be accepted on a case by case basis by the Data Warehouse Committee.
 
 - Issues/Ticketing system
 
+The ability to address issues and requests as the arise is an important feature. There are many options, including building an integrated issue system or using an existing system already used by the library.
 
 ## Infrastructure (Rob)
 
